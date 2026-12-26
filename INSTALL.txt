@@ -1,0 +1,6 @@
+Open preview.html locally after extracting the ZIP. Keep the assets folder beside it.
+Create a public repository named yashrane2007 under yashrane2007.
+Upload README.md and assets to its root. Replace any existing profile README only after backing it up.
+For the automatic calendar, also include calendar_update.py and the hidden .github/workflows/activity.yml. Git tracks the hidden folder when you run git add . in the extracted repo. Enable Actions and allow the workflow to write repository contents. Run Refresh contribution calendar manually if needed. It uses the built-in GitHub token to read contributions and commit only assets/activity.svg daily. Without this workflow the card links to your profile.
+build.py is optional source for regenerating the cards and README. It resets the calendar to the link card.
+GitHub controls the page background, pinned repositories and native contribution calendar. The artwork stays dark in either theme.

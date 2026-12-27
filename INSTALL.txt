@@ -1,7 +1,0 @@
-Existing Noir profile
-Upload the four signature and reel files from assets into the existing assets directory. Replace README.md in the repository root. Keep your activity.svg and existing workflow. No need to delete older assets.
-
-New profile
-Upload README.md and assets to the root of the public yashrane2007/yashrane2007 repository. The optional calendar needs calendar_update.py and .github/workflows/activity.yml with permission to commit assets/activity.svg. Without it the activity section links to GitHub.
-
-motion.py is optional artwork source. Regeneration requires NumPy, SciPy, Pillow and the Inter and DM Mono font files at the paths set in the script.

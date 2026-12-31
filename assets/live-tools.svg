@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="144" viewBox="0 0 1000 144" role="img" aria-label="Tech stack">
+<style>
+text{font-family:'DejaVu Sans Mono',monospace}
+@media(prefers-reduced-motion:no-preference){
+.type{animation:write 12s steps(20,end) infinite -6s}
+.cursor{animation:blink 1s steps(1) infinite}
+.bar,.float,.pulse,.ball,.route,.scan,.check{transform-box:fill-box;transform-origin:center;animation:wave 2s ease-in-out infinite alternate}
+.float{animation-name:float}.pulse{animation-name:pulse}.ball{animation:ball 2.3s linear infinite}.route{animation:ride 4s linear infinite}.scan{animation:scan 5s linear infinite}.check{stroke-dasharray:150;animation:draw 4s ease infinite}
+}
+@keyframes write{0%,99%,100%{transform:translateX(-280px)}18%,91%{transform:translateX(0)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes wave{from{transform:scaleY(.18);opacity:.45}to{transform:scaleY(1)}}
+@keyframes float{to{transform:translateY(-10px)}}
+@keyframes pulse{50%{opacity:.15}}
+@keyframes ball{0%,100%{transform:translate(0,-14px)}50%{transform:translate(180px,14px)}}
+@keyframes ride{0%{transform:translate(0,0)}25%{transform:translate(55px,0)}54%{transform:translate(99px,-44px)}96%,100%{transform:translate(198px,-44px)}}
+@keyframes scan{to{transform:translateX(210px)}}
+@keyframes draw{0%{stroke-dashoffset:150}45%,100%{stroke-dashoffset:0}}
+</style>
+<rect x="1" y="1" width="998" height="142" rx="18" fill="#080a0c" stroke="#262b2e" stroke-width="2"/>
+<text x="36" y="61" style="font:700 39px 'DejaVu Sans',sans-serif;letter-spacing:-1px" fill="#f4f5f0">Tech stack</text>
+<clipPath id="mask"><rect class="type" x="64" y="77" width="280" height="48"/></clipPath>
+<g fill="#c4ff51" font-size="23"><text x="36" y="109">$</text><text x="64" y="109" clip-path="url(#mask)" textLength="280" lengthAdjust="spacingAndGlyphs">ls languages/ tools/</text><g class="type"><rect class="cursor" x="346" y="88" width="3" height="25"/></g></g>
+<g transform="translate(740 32)" color="#c4ff51" fill="#c4ff51"><text x="0" y="55" font-size="46" class="pulse" fill="currentColor">{ } &lt;/&gt;</text></g></svg>

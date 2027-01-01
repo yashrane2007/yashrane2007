@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="282" viewBox="0 0 1000 282" role="img" aria-labelledby="title desc">
 <title id="title">Yash Rane · Software Developer</title>
-<desc id="desc">Computer science student in Pune. Examples from Frameflow, Y-Ai and MetroLens.</desc>
+<desc id="desc">Computer science student in Pune. Examples from Frameflow, PageFlow, Y-Ai and MetroLens.</desc>
 <style>
 text{font-family:'DejaVu Sans Mono',Consolas,monospace;fill:#f4f5f0}
 .lime{fill:#c4ff51}.muted{fill:#abb3b6}.hint{font-size:16px;letter-spacing:1px}
 .line{opacity:0}.first{opacity:1}
 @media (prefers-reduced-motion:no-preference){
-.line{animation:cycle 18s linear infinite;animation-delay:var(--delay)}
+.line{animation:cycle 24s linear infinite;animation-delay:var(--delay)}
 .caret{animation:blink 1s steps(1) infinite}
-.run0{animation:type0 18s steps(35,end) infinite;animation-delay:0s;transform:translateX(-490px)}
-@keyframes type0{0%,2%,32%,100%{transform:translateX(-490px)}15%,28%{transform:translateX(0)}}
-.run1{animation:type1 18s steps(38,end) infinite;animation-delay:6s;transform:translateX(-532px)}
-@keyframes type1{0%,2%,32%,100%{transform:translateX(-532px)}15%,28%{transform:translateX(0)}}
-.run2{animation:type2 18s steps(37,end) infinite;animation-delay:12s;transform:translateX(-518px)}
-@keyframes type2{0%,2%,32%,100%{transform:translateX(-518px)}15%,28%{transform:translateX(0)}}
-}
-@keyframes cycle{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+.run0{animation:type0 24s steps(35,end) infinite;animation-delay:0s;transform:translateX(-490px)}
+@keyframes type0{0%,2%,24%,100%{transform:translateX(-490px)}11%,21%{transform:translateX(0)}}
+.run1{animation:type1 24s steps(38,end) infinite;animation-delay:6s;transform:translateX(-532px)}
+@keyframes type1{0%,2%,24%,100%{transform:translateX(-532px)}11%,21%{transform:translateX(0)}}
+.run2{animation:type2 24s steps(37,end) infinite;animation-delay:12s;transform:translateX(-518px)}
+@keyframes type2{0%,2%,24%,100%{transform:translateX(-518px)}11%,21%{transform:translateX(0)}}
+.run3{animation:type3 24s steps(40,end) infinite;animation-delay:18s;transform:translateX(-560px)} @keyframes type3{0%,2%,24%,100%{transform:translateX(-560px)}11%,21%{transform:translateX(0)}}}
+@keyframes cycle{0%,24.99%{opacity:1}25%,100%{opacity:0}}
 @keyframes blink{0%,100%{opacity:1}56%{opacity:0}}
 </style>
 <rect x="1" y="1" width="998" height="280" rx="20" fill="#080a0c" stroke="#262b2e" stroke-width="2"/>
@@ -42,4 +42,10 @@ text{font-family:'DejaVu Sans Mono',Consolas,monospace;fill:#f4f5f0}
 <text x="74" y="244" font-size="23" textLength="518" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask2)">Find a meeting point along the metro.</text>
 <g class="run2"><rect class="lime caret" x="594" y="222" width="3" height="26"/></g>
 <text x="960" y="242" text-anchor="end" class="lime hint">METROLENS</text></g>
+<g class="line " style="--delay:18s">
+<clipPath id="mask3"><rect class="run3" x="74" y="205" width="560" height="55"/></clipPath>
+<text class="lime" font-size="25" x="40" y="245">&gt;</text>
+<text x="74" y="244" font-size="23" textLength="560" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask3)">Turn scanned pages into searchable text.</text>
+<g class="run3"><rect class="lime caret" x="636" y="222" width="3" height="26"/></g>
+<text x="960" y="242" text-anchor="end" class="lime hint">PAGEFLOW</text></g>
 </svg>

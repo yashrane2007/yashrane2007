@@ -1,12 +1,16 @@
-<img width="100%" src="./assets/terminal.svg" alt="Yash Rane · Software Developer in Pune, India · Frameflow, Y-Ai and MetroLens">
+<img width="100%" src="./assets/terminal.svg" alt="Yash Rane · Software Developer in Pune, India · Frameflow, PageFlow, Y-Ai and MetroLens">
 
 <a href="https://www.linkedin.com/in/yash-rane2007/"><img width="23%" src="./assets/in.svg" alt="LinkedIn"></a> <a href="mailto:raneyash443@gmail.com"><img width="47%" src="./assets/mail.svg" alt="raneyash443@gmail.com"></a> <a href="https://github.com/yashrane2007"><img width="26%" src="./assets/git.svg" alt="GitHub"></a>
 
-<img width="100%" src="./assets/live-profile.svg" alt="About me · I study computer science in Pune. I build tools for editing video, comparing AI models and planning journeys around the city.">
+<img width="100%" src="./assets/live-profile.svg" alt="About me · I study computer science in Pune. I build browser tools for video and PDF editing, AI model comparison and travel planning.">
 
 <a href="https://frameflow-studio-azure.vercel.app/"><img width="100%" src="./assets/live-frameflow.svg" alt="Frameflow Studio · Edit video in the browser with one command. Split 60/40, rotate 90°, then mute. Undo the whole sequence in a single step. Grade colour, key out backgrounds and mix audio. Add captions and export up to 4K on supported devices."></a>
 
 <a href="https://frameflow-studio-azure.vercel.app/"><img width="24%" src="./assets/go-editor.svg" alt="Editor"></a> <a href="https://github.com/yashrane2007/Frameflow"><img width="24%" src="./assets/go-source.svg" alt="Source"></a> <a href="https://github.com/yashrane2007/Frameflow/blob/main/src/assistant.js"><img width="24%" src="./assets/go-engine.svg" alt="Engine"></a> <a href="https://github.com/yashrane2007/Frameflow/tree/main/test"><img width="24%" src="./assets/go-tests.svg" alt="Tests"></a>
+
+<a href="https://page-flow-eight.vercel.app/"><img width="100%" src="./assets/live-page.svg" alt="PageFlow · 47 PDF tools run locally in your browser. Click to edit text, rearrange pages or fill forms. Make English scans searchable with OCR. Export to DOCX, XLSX and PPTX, or redact a region. Ask Y-Ai about text you choose to share."></a>
+
+<a href="https://page-flow-eight.vercel.app/"><img width="24%" src="./assets/go-editor.svg" alt="Editor"></a> <a href="https://github.com/yashrane2007/PageFlow"><img width="24%" src="./assets/go-source.svg" alt="Source"></a> <a href="https://github.com/yashrane2007/PageFlow#readme"><img width="24%" src="./assets/go-overview.svg" alt="Overview"></a> <a href="https://github.com/yashrane2007/PageFlow/tree/main/test"><img width="24%" src="./assets/go-tests.svg" alt="Tests"></a>
 
 <a href="https://y-ai-chat.vercel.app/"><img width="100%" src="./assets/live-yai.svg" alt="Y-Ai · Compare AI models in one workspace. Send one prompt to several models side by side. Orbit routes by task, media, response speed and quota. Council combines replies into one answer. Bench checks code traces and structured output. Supabase saves your conversations across sessions."></a>
 
@@ -20,11 +24,7 @@
 
 <a href="https://levelport.vercel.app/"><img width="24%" src="./assets/go-play.svg" alt="Play"></a> <a href="https://github.com/yashrane2007/levelport"><img width="24%" src="./assets/go-source.svg" alt="Source"></a>
 
-<a href="./projects/p2.md"><img width="100%" src="./assets/live-page.svg" alt="Pagefold Studio · Private PDF editor prototype · On hold Reorder pages, highlight text and sign PDFs locally."></a>
-
-<a href="./projects/p2.md"><img width="24%" src="./assets/go-overview.svg" alt="Overview"></a>
-
-<img width="100%" src="./assets/live-tools.svg" alt="Tech stack · JavaScript, TypeScript, Python, Java, C++, HTML5, CSS, React, Tailwind CSS, Vite, Node.js, Express, PostgreSQL, Supabase, Zod, Gemini API, Hugging Face, Google Maps, GitHub, Vercel">
+<img width="100%" src="./assets/live-tools.svg" alt="Tech stack · JavaScript, TypeScript, Python, Java, C++, HTML5, CSS, React, Tailwind CSS, Vite, Node.js, Express, PostgreSQL, Supabase, Zod, Gemini API, Hugging Face, Google Maps, GitHub, Vercel, PDF.js, pdf-lib, Tesseract.js, qpdf WASM, IndexedDB">
 
 <img width="100%" src="./assets/live-team.svg" alt="Team Astra · Smart India Hackathon 2026 I led Team Astra on two public-service prototypes.">
 

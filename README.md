@@ -1,8 +1,8 @@
-<img width="100%" src="./assets/terminal.svg" alt="Yash Rane · Software Developer in Pune, India · Frameflow, PageFlow, Y-Ai and MetroLens">
+<img width="100%" src="./assets/terminal.svg" alt="Yash Rane · Software Development Engineer · Pune, India">
 
 <a href="https://www.linkedin.com/in/yash-rane2007/"><img width="23%" src="./assets/in.svg" alt="LinkedIn"></a> <a href="mailto:raneyash443@gmail.com"><img width="47%" src="./assets/mail.svg" alt="raneyash443@gmail.com"></a> <a href="https://github.com/yashrane2007"><img width="26%" src="./assets/git.svg" alt="GitHub"></a>
 
-<img width="100%" src="./assets/live-profile.svg" alt="About me · I study computer science in Pune. I build browser tools for video and PDF editing, AI model comparison and travel planning.">
+<img width="100%" src="./assets/live-profile.svg" alt="About me · I study computer science in Pune. I build user interfaces, APIs and backend services. I like making complex software feel simple to use.">
 
 <a href="https://frameflow-studio-azure.vercel.app/"><img width="100%" src="./assets/live-frameflow.svg" alt="Frameflow Studio · Edit video in the browser with one command. Split 60/40, rotate 90°, then mute. Undo the whole sequence in a single step. Grade colour, key out backgrounds and mix audio. Add captions and export up to 4K on supported devices."></a>
 

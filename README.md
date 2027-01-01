@@ -16,7 +16,7 @@
 
 <a href="https://y-ai-chat.vercel.app/"><img width="24%" src="./assets/v2/go-workspace.svg" alt="Workspace"></a> <a href="https://github.com/yashrane2007/Y-Ai"><img width="24%" src="./assets/v2/go-source.svg" alt="Source"></a> <a href="https://github.com/yashrane2007/Y-Ai/blob/main/src/router.js"><img width="24%" src="./assets/v2/go-router.svg" alt="Router"></a> <a href="https://github.com/yashrane2007/Y-Ai/tree/main/test"><img width="24%" src="./assets/v2/go-tests.svg" alt="Tests"></a>
 
-<a href="https://metrolens-ai-rho.vercel.app/"><img width="100%" src="./assets/v2/live-metro.svg" alt="MetroLens AI · Plan a journey across Pune. Compare routes and see why each one ranks where it does. Find a meeting point that balances travel times. Explore detours along your route and identify landmarks. Estimate ride fares for walks longer than 1 km."></a>
+<a href="https://metrolens-ai-rho.vercel.app/"><img width="100%" src="./assets/v3/metro.svg" alt="MetroLens AI · Plan a trip across Pune. Rank routes by time, cost or a balance of both. See the selected route on the map and share directions. Find a meeting point with similar travel times. Filter detours by the extra time you can spare. Estimate ride fares for walking stretches over 1 km."></a>
 
 <a href="https://metrolens-ai-rho.vercel.app/"><img width="24%" src="./assets/v2/go-plan-trip.svg" alt="Plan trip"></a> <a href="https://github.com/yashrane2007/Metro-Lens-"><img width="24%" src="./assets/v2/go-source.svg" alt="Source"></a> <a href="https://github.com/yashrane2007/Metro-Lens-/blob/main/server/rides.js"><img width="24%" src="./assets/v2/go-ride-logic.svg" alt="Ride logic"></a> <a href="https://github.com/yashrane2007/Metro-Lens-/blob/main/smoke.mjs"><img width="24%" src="./assets/v2/go-tests.svg" alt="Tests"></a>
 
@@ -28,13 +28,13 @@
 
 <img width="100%" src="./assets/v2/live-team.svg" alt="Team Astra · Smart India Hackathon 2026 I led Team Astra on two public-service prototypes.">
 
-<a href="https://emapan.vercel.app/"><img width="100%" src="./assets/v2/live-mapan.svg" alt="e-Māpan · SIH26036 · Legal metrology Register a weighing instrument and log an inspection. Check the issued certificate by scanning a QR code."></a>
+<a href="https://emapan.vercel.app/"><img width="100%" src="./assets/v3/mapan.svg" alt="e-Māpan · SIH 2026 · SIH26036 · Legal metrology Register instruments and flag duplicate serial numbers. Schedule inspections and track applications. Check readings against permitted error limits. Run three measurement trials for fuel dispensers. Scan a QR code to verify a demo certificate."></a>
 
-<a href="https://emapan.vercel.app/"><img width="24%" src="./assets/v2/go-prototype.svg" alt="Prototype"></a>
+<a href="https://emapan.vercel.app/"><img width="24%" src="./assets/v3/demo.svg" alt="Live demo"></a> <a href="https://github.com/yashrane2007/E-mapan"><img width="24%" src="./assets/v2/go-source.svg" alt="Source"></a>
 
-<a href="https://yukti-bice.vercel.app/"><img width="100%" src="./assets/v2/live-yukti.svg" alt="Yukti · SIH26136 · Public procurement Match startup proposals to a department’s challenge. Compare eligibility and track pilot milestones."></a>
+<a href="https://yukti-bice.vercel.app/"><img width="100%" src="./assets/v3/yukti.svg" alt="Yukti · SIH 2026 · SIH26136 · Public procurement Publish a challenge and discover eligible startups. Compare proposals and match scores side by side. Record evaluations and shortlist candidates. Track field pilots, delivery milestones and payments. Review issues and risks before deciding what to scale."></a>
 
-<a href="https://yukti-bice.vercel.app/"><img width="24%" src="./assets/v2/go-prototype.svg" alt="Prototype"></a> <a href="https://github.com/yashrane2007/SIH-2026"><img width="24%" src="./assets/v2/go-source.svg" alt="Source"></a>
+<a href="https://yukti-bice.vercel.app/"><img width="24%" src="./assets/v3/demo.svg" alt="Live demo"></a> <a href="https://github.com/yashrane2007/Yukti"><img width="24%" src="./assets/v2/go-source.svg" alt="Source"></a>
 
 <a href="mailto:raneyash443@gmail.com"><img width="100%" src="./assets/v2/live-end.svg" alt="Open to internships · Interested in working together? I’m open to internships and open-source collaboration."></a>
 

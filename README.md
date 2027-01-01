@@ -24,7 +24,7 @@
 
 <a href="./projects/p2.md"><img width="24%" src="./assets/go-overview.svg" alt="Overview"></a>
 
-<img width="100%" src="./assets/live-tools.svg" alt="Tech stack · Languages and tools I use JavaScript   TypeScript   Python   Java   C++ React   Node.js   CSS   Vite   Gemini API Supabase   GitHub   Vercel">
+<img width="100%" src="./assets/live-tools.svg" alt="Tech stack · JavaScript, TypeScript, Python, Java, C++, HTML5, CSS, React, Tailwind CSS, Vite, Node.js, Express, PostgreSQL, Supabase, Zod, Gemini API, Hugging Face, Google Maps, GitHub, Vercel">
 
 <img width="100%" src="./assets/live-team.svg" alt="Team Astra · Smart India Hackathon 2026 I led Team Astra on two public-service prototypes.">
 

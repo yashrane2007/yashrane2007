@@ -2,67 +2,40 @@
 
 <a href="https://www.linkedin.com/in/yash-rane2007/"><img width="23%" src="./assets/in.svg" alt="LinkedIn"></a> <a href="mailto:raneyash443@gmail.com"><img width="47%" src="./assets/mail.svg" alt="raneyash443@gmail.com"></a> <a href="https://github.com/yashrane2007"><img width="26%" src="./assets/git.svg" alt="GitHub"></a>
 
-<img width="100%" src="./assets/live-profile.svg" alt="About me">
+<img width="100%" src="./assets/live-profile.svg" alt="About me · I study computer science in Pune. I build tools for editing video, comparing AI models and planning journeys around the city.">
 
-I'm a B.Tech computer science student in Pune. I build browser tools for editing video, comparing AI models and planning trips around the city. I'm open to software engineering internships and open-source collaboration.
+<a href="https://frameflow-studio-azure.vercel.app/"><img width="100%" src="./assets/live-frameflow.svg" alt="Frameflow Studio · Edit video in the browser with one command. Split 60/40, rotate 90°, then mute. Undo the whole sequence in a single step. Grade colour, key out backgrounds and mix audio. Add captions and export up to 4K on supported devices."></a>
 
-## Featured projects
+<a href="https://frameflow-studio-azure.vercel.app/"><img width="24%" src="./assets/go-editor.svg" alt="Editor"></a> <a href="https://github.com/yashrane2007/Frameflow"><img width="24%" src="./assets/go-source.svg" alt="Source"></a> <a href="https://github.com/yashrane2007/Frameflow/blob/main/src/assistant.js"><img width="24%" src="./assets/go-engine.svg" alt="Engine"></a> <a href="https://github.com/yashrane2007/Frameflow/tree/main/test"><img width="24%" src="./assets/go-tests.svg" alt="Tests"></a>
 
-<a href="https://github.com/yashrane2007/Frameflow"><img width="100%" src="./assets/live-frameflow.svg" alt="Frameflow Studio"></a>
+<a href="https://y-ai-chat.vercel.app/"><img width="100%" src="./assets/live-yai.svg" alt="Y-Ai · Compare AI models in one workspace. Send one prompt to several models side by side. Orbit routes by task, media, response speed and quota. Council combines replies into one answer. Bench checks code traces and structured output. Supabase saves your conversations across sessions."></a>
 
-Browser video editor · [Open editor](https://frameflow-studio-azure.vercel.app/) · [Source](https://github.com/yashrane2007/Frameflow) · [Command engine](https://github.com/yashrane2007/Frameflow/blob/main/src/assistant.js) · [Tests](https://github.com/yashrane2007/Frameflow/tree/main/test)
+<a href="https://y-ai-chat.vercel.app/"><img width="24%" src="./assets/go-workspace.svg" alt="Workspace"></a> <a href="https://github.com/yashrane2007/Y-Ai"><img width="24%" src="./assets/go-source.svg" alt="Source"></a> <a href="https://github.com/yashrane2007/Y-Ai/blob/main/src/router.js"><img width="24%" src="./assets/go-router.svg" alt="Router"></a> <a href="https://github.com/yashrane2007/Y-Ai/tree/main/test"><img width="24%" src="./assets/go-tests.svg" alt="Tests"></a>
 
-Type **“split 60/40, rotate 90°, then mute”** to make three edits in one step. One undo restores the previous timeline.
+<a href="https://metrolens-ai-rho.vercel.app/"><img width="100%" src="./assets/live-metro.svg" alt="MetroLens AI · Plan a journey across Pune. Compare routes and see why each one ranks where it does. Find a meeting point that balances travel times. Explore detours along your route and identify landmarks. Estimate ride fares for walks longer than 1 km."></a>
 
-- The editor checks the full command before applying changes and rejects edits aimed at a stale selection.
-- The timeline supports colour grading, chroma key, captions and audio mixing. Export reaches 4K on supported hardware.
+<a href="https://metrolens-ai-rho.vercel.app/"><img width="24%" src="./assets/go-plan-trip.svg" alt="Plan trip"></a> <a href="https://github.com/yashrane2007/Metro-Lens-"><img width="24%" src="./assets/go-source.svg" alt="Source"></a> <a href="https://github.com/yashrane2007/Metro-Lens-/blob/main/server/rides.js"><img width="24%" src="./assets/go-ride-logic.svg" alt="Ride logic"></a> <a href="https://github.com/yashrane2007/Metro-Lens-/blob/main/smoke.mjs"><img width="24%" src="./assets/go-tests.svg" alt="Tests"></a>
 
-<a href="https://github.com/yashrane2007/Y-Ai"><img width="100%" src="./assets/live-yai.svg" alt="Y-Ai"></a>
+<a href="https://levelport.vercel.app/"><img width="100%" src="./assets/live-level.svg" alt="Levelport · Play head-to-head in a browser arcade. Share a room code with a friend or practise with bots. Explore the curated single-player collection."></a>
 
-Multi-model AI workspace · [Open workspace](https://y-ai-chat.vercel.app/) · [Source](https://github.com/yashrane2007/Y-Ai) · [Orbit router](https://github.com/yashrane2007/Y-Ai/blob/main/src/router.js) · [Tests](https://github.com/yashrane2007/Y-Ai/tree/main/test)
+<a href="https://levelport.vercel.app/"><img width="24%" src="./assets/go-play.svg" alt="Play"></a> <a href="https://github.com/yashrane2007/levelport"><img width="24%" src="./assets/go-source.svg" alt="Source"></a>
 
-Send one prompt to several models, compare their replies side by side or use Council to combine them into one answer.
+<a href="./projects/p2.md"><img width="100%" src="./assets/live-page.svg" alt="Pagefold Studio · Private PDF editor prototype · On hold Reorder pages, highlight text and sign PDFs locally."></a>
 
-- Orbit selects a model using the task, media requirements, observed response speed and remaining quota.
-- Bench runs repeatable checks for tasks like code tracing and structured output. Supabase handles sign-in and saved conversations.
+<a href="./projects/p2.md"><img width="24%" src="./assets/go-overview.svg" alt="Overview"></a>
 
-<a href="https://github.com/yashrane2007/Metro-Lens-"><img width="100%" src="./assets/live-metro.svg" alt="MetroLens AI"></a>
+<img width="100%" src="./assets/live-tools.svg" alt="Tech stack · Languages and tools I use JavaScript   TypeScript   Python   Java   C++ React   Node.js   CSS   Vite   Gemini API Supabase   GitHub   Vercel">
 
-Pune journey planner · [Plan a trip](https://metrolens-ai-rho.vercel.app/) · [Source](https://github.com/yashrane2007/Metro-Lens-) · [Ride logic](https://github.com/yashrane2007/Metro-Lens-/blob/main/server/rides.js) · [Smoke tests](https://github.com/yashrane2007/Metro-Lens-/blob/main/smoke.mjs)
+<img width="100%" src="./assets/live-team.svg" alt="Team Astra · Smart India Hackathon 2026 I led Team Astra on two public-service prototypes.">
 
-Plan a trip across Pune, find a convenient meeting point or explore places along a route.
+<a href="https://emapan.vercel.app/"><img width="100%" src="./assets/live-mapan.svg" alt="e-Māpan · SIH26036 · Legal metrology Register a weighing instrument and log an inspection. Check the issued certificate by scanning a QR code."></a>
 
-- The planner groups consecutive walking directions. If a continuous walk exceeds 1 km, it suggests a ride and estimates the fare.
-- Google Places and Routes supply place and transit data. Gemini helps identify landmarks from photos.
+<a href="https://emapan.vercel.app/"><img width="24%" src="./assets/go-prototype.svg" alt="Prototype"></a>
 
-## Other projects
+<a href="https://yukti-bice.vercel.app/"><img width="100%" src="./assets/live-yukti.svg" alt="Yukti · SIH26136 · Public procurement Match startup proposals to a department’s challenge. Compare eligibility and track pilot milestones."></a>
 
-<a href="https://levelport.vercel.app/"><img width="100%" src="./assets/live-level.svg" alt="Levelport"></a>
+<a href="https://yukti-bice.vercel.app/"><img width="24%" src="./assets/go-prototype.svg" alt="Prototype"></a> <a href="https://github.com/yashrane2007/SIH-2026"><img width="24%" src="./assets/go-source.svg" alt="Source"></a>
 
-**[Levelport](https://levelport.vercel.app/)** · A browser arcade with two-player room codes, bot matches and a curated solo collection. [Source and credits](https://github.com/yashrane2007/levelport)
+<a href="mailto:raneyash443@gmail.com"><img width="100%" src="./assets/live-end.svg" alt="Open to internships · Interested in working together? I’m open to internships and open-source collaboration."></a>
 
-<a href="./projects/p2.md"><img width="100%" src="./assets/live-page.svg" alt="Pagefold Studio"></a>
-
-**[Pagefold Studio](./projects/p2.md)** · A private PDF editor prototype for rearranging, annotating and signing pages locally. Development is on hold.
-
-<img width="100%" src="./assets/live-tools.svg" alt="Tech stack">
-
-<img width="100%" src="./assets/tech.svg" alt="JavaScript · TypeScript · Python · Java · C++ · React · Node.js · CSS · Gemini API · GitHub · Vercel · Vite · Supabase">
-
-<img width="100%" src="./assets/live-team.svg" alt="Team Astra">
-
-## Smart India Hackathon 2026 · Team Astra
-
-I led our team on two public-service prototypes.
-
-<a href="https://emapan.vercel.app/"><img width="100%" src="./assets/live-mapan.svg" alt="e-Māpan"></a>
-
-**[e-Māpan](https://emapan.vercel.app/)** · SIH26036 · Register a weighing instrument, record an inspection and check the resulting certificate by QR code.
-
-<a href="https://yukti-bice.vercel.app/"><img width="100%" src="./assets/live-yukti.svg" alt="Yukti"></a>
-
-**[Yukti](https://yukti-bice.vercel.app/)** · SIH26136 · Match a department's challenge with startup proposals, compare eligibility and track pilot milestones. [Source](https://github.com/yashrane2007/SIH-2026)
-
-<a href="mailto:raneyash443@gmail.com"><img width="100%" src="./assets/live-end.svg" alt="Open to internships"></a>
-
-[Email me](mailto:raneyash443@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yash-rane2007/)
+<a href="mailto:raneyash443@gmail.com"><img width="24%" src="./assets/go-email.svg" alt="Email"></a> <a href="https://www.linkedin.com/in/yash-rane2007/"><img width="24%" src="./assets/go-linkedin.svg" alt="LinkedIn"></a>

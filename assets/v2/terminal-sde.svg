@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="282" viewBox="0 0 1000 282" role="img" aria-labelledby="title desc">
+<title id="title">Yash Rane · Software Development Engineer</title>
+<desc id="desc">Computer science student in Pune. Examples from Frameflow, PageFlow, Y-Ai and MetroLens.</desc>
+<defs><linearGradient id="inkbase" x2="1" y2=".32"><stop stop-color="#111619"/><stop offset=".58" stop-color="#080b0e"/><stop offset="1" stop-color="#0c1210"/></linearGradient><radialGradient id="halo"><stop stop-color="#baff51" stop-opacity=".105"/><stop offset="1" stop-color="#94e95a" stop-opacity="0"/></radialGradient><linearGradient id="ray"><stop stop-color="#bafa68" stop-opacity="0"/><stop offset=".54" stop-color="#dcffad" stop-opacity=".8"/><stop offset="1" stop-color="#bafa68" stop-opacity="0"/></linearGradient></defs><style>
+text{font-family:'DejaVu Sans Mono',Consolas,monospace;fill:#f4f5f0}
+.lime{fill:#c4ff51}.muted{fill:#abb3b6}.hint{font-size:16px;letter-spacing:1px}
+.line{opacity:0}.first{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+.line{animation:cycle 24s linear infinite;animation-delay:var(--delay)}
+.caret{animation:blink 1.25s ease-in-out infinite}
+.run0{animation:type0 24s steps(35,end) infinite;animation-delay:0s;transform:translateX(-490px)}
+@keyframes type0{0%,2%,24%,100%{transform:translateX(-490px)}11%,21%{transform:translateX(0)}}
+.run1{animation:type1 24s steps(38,end) infinite;animation-delay:6s;transform:translateX(-532px)}
+@keyframes type1{0%,2%,24%,100%{transform:translateX(-532px)}11%,21%{transform:translateX(0)}}
+.run2{animation:type2 24s steps(37,end) infinite;animation-delay:12s;transform:translateX(-518px)}
+@keyframes type2{0%,2%,24%,100%{transform:translateX(-518px)}11%,21%{transform:translateX(0)}}
+.run3{animation:type3 24s steps(40,end) infinite;animation-delay:18s;transform:translateX(-560px)} @keyframes type3{0%,2%,24%,100%{transform:translateX(-560px)}11%,21%{transform:translateX(0)}}}
+@keyframes cycle{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+@keyframes blink{0%,100%{opacity:1}56%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){.aura{animation:drift 10s ease-in-out -6s infinite alternate}.glide{animation:glide 10s cubic-bezier(.33,0,.23,1) -6s infinite}.beat rect{transform-origin:center;transform-box:fill-box;animation:breath 3.8s ease-in-out var(--time) infinite}.arrow{animation:nudge 12s ease-in-out -6s infinite}}@keyframes breath{0%,100%{transform:scaleY(.7)}48%{transform:scaleY(1.12)}}@keyframes drift{from{transform:translateX(-58px);opacity:.64}to{transform:translateX(40px);opacity:1}}@keyframes glide{0%{transform:translateX(-310px)}58%,100%{transform:translateX(1080px)}}@keyframes nudge{0%,25%,100%{opacity:.52}12%{transform:translateX(4px);opacity:1}}</style>
+<rect x="1" y="1" width="998" height="280" rx="20" fill="url(#inkbase)" stroke="#262b2e" stroke-width="2"/><ellipse class="aura" cx="827" cy="75" rx="294" ry="148" fill="url(#halo)"/>
+<text x="40" y="43" class="lime hint">$ whoami</text>
+<text x="40" y="117" style="font:700 70px 'DejaVu Sans',Arial,sans-serif;letter-spacing:-3px">Yash Rane<tspan class="lime">.</tspan></text>
+<text x="42" y="163" font-size="24">Software Development Engineer<tspan class="muted">  /  Pune, India</tspan></text>
+<g class="beat" fill="#c4ff51"><rect style="--time:-0.115s" x="678" y="96" width="4" height="6" rx="2" opacity="0.30"/><rect style="--time:-0.230s" x="685" y="92.5" width="4" height="13" rx="2" opacity="0.35"/><rect style="--time:-0.345s" x="692" y="84.5" width="4" height="29" rx="2" opacity="0.40"/><rect style="--time:-0.460s" x="699" y="84.5" width="4" height="29" rx="2" opacity="0.46"/><rect style="--time:-0.575s" x="706" y="94" width="4" height="10" rx="2" opacity="0.51"/><rect style="--time:-0.690s" x="713" y="81.5" width="4" height="35" rx="2" opacity="0.56"/><rect style="--time:-0.805s" x="720" y="85.5" width="4" height="27" rx="2" opacity="0.60"/><rect style="--time:-0.920s" x="727" y="94.5" width="4" height="9" rx="2" opacity="0.65"/><rect style="--time:-1.035s" x="734" y="92.5" width="4" height="13" rx="2" opacity="0.69"/><rect style="--time:-1.150s" x="741" y="70" width="4" height="58" rx="2" opacity="0.74"/><rect style="--time:-1.265s" x="748" y="58" width="4" height="82" rx="2" opacity="0.78"/><rect style="--time:-1.380s" x="755" y="76.5" width="4" height="45" rx="2" opacity="0.81"/><rect style="--time:-1.495s" x="762" y="87" width="4" height="24" rx="2" opacity="0.85"/><rect style="--time:-1.610s" x="769" y="84" width="4" height="30" rx="2" opacity="0.88"/><rect style="--time:-1.725s" x="776" y="89" width="4" height="20" rx="2" opacity="0.91"/><rect style="--time:-1.840s" x="783" y="84.5" width="4" height="29" rx="2" opacity="0.93"/><rect style="--time:-1.955s" x="790" y="79" width="4" height="40" rx="2" opacity="0.95"/><rect style="--time:-2.070s" x="797" y="48" width="4" height="102" rx="2" opacity="0.97"/><rect style="--time:-2.185s" x="804" y="53" width="4" height="92" rx="2" opacity="0.98"/><rect style="--time:-2.300s" x="811" y="85.5" width="4" height="27" rx="2" opacity="0.99"/><rect style="--time:-2.415s" x="818" y="90.5" width="4" height="17" rx="2" opacity="1.00"/><rect style="--time:-2.530s" x="825" y="84" width="4" height="30" rx="2" opacity="1.00"/><rect style="--time:-2.645s" x="832" y="67" width="4" height="64" rx="2" opacity="1.00"/><rect style="--time:-2.760s" x="839" y="85.5" width="4" height="27" rx="2" opacity="0.99"/><rect style="--time:-2.875s" x="846" y="67.5" width="4" height="63" rx="2" opacity="0.98"/><rect style="--time:-2.990s" x="853" y="52.5" width="4" height="93" rx="2" opacity="0.97"/><rect style="--time:-3.105s" x="860" y="73.5" width="4" height="51" rx="2" opacity="0.95"/><rect style="--time:-3.220s" x="867" y="95" width="4" height="8" rx="2" opacity="0.93"/><rect style="--time:-3.335s" x="874" y="87" width="4" height="24" rx="2" opacity="0.91"/><rect style="--time:-3.450s" x="881" y="65.5" width="4" height="67" rx="2" opacity="0.88"/><rect style="--time:-3.565s" x="888" y="67" width="4" height="64" rx="2" opacity="0.85"/><rect style="--time:-3.680s" x="895" y="95" width="4" height="8" rx="2" opacity="0.81"/><rect style="--time:-3.795s" x="902" y="74" width="4" height="50" rx="2" opacity="0.78"/><rect style="--time:-3.910s" x="909" y="79" width="4" height="40" rx="2" opacity="0.74"/><rect style="--time:-4.025s" x="916" y="94.5" width="4" height="9" rx="2" opacity="0.69"/><rect style="--time:-4.140s" x="923" y="95" width="4" height="8" rx="2" opacity="0.65"/><rect style="--time:-4.255s" x="930" y="81.5" width="4" height="35" rx="2" opacity="0.60"/><rect style="--time:-4.370s" x="937" y="75.5" width="4" height="47" rx="2" opacity="0.56"/><rect style="--time:-4.485s" x="944" y="85.5" width="4" height="27" rx="2" opacity="0.51"/><rect style="--time:-4.600s" x="951" y="94" width="4" height="10" rx="2" opacity="0.46"/><rect style="--time:-4.715s" x="958" y="92" width="4" height="14" rx="2" opacity="0.40"/></g>
+<path d="M40 194H960" stroke="#303638"/>
+<g class="line first" style="--delay:0s">
+<clipPath id="mask0"><rect class="run0" x="74" y="205" width="490" height="55"/></clipPath>
+<text class="lime" font-size="25" x="40" y="245">&gt;</text>
+<text x="74" y="244" font-size="23" textLength="490" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask0)">Split 60/40, rotate 90°, then mute.</text>
+<g class="run0"><rect class="lime caret" x="566" y="222" width="3" height="26"/></g>
+<text x="960" y="242" text-anchor="end" class="lime hint">FRAMEFLOW</text></g>
+<g class="line " style="--delay:6s">
+<clipPath id="mask1"><rect class="run1" x="74" y="205" width="532" height="55"/></clipPath>
+<text class="lime" font-size="25" x="40" y="245">&gt;</text>
+<text x="74" y="244" font-size="23" textLength="532" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask1)">Compare two models on the same prompt.</text>
+<g class="run1"><rect class="lime caret" x="608" y="222" width="3" height="26"/></g>
+<text x="960" y="242" text-anchor="end" class="lime hint">Y-AI</text></g>
+<g class="line " style="--delay:12s">
+<clipPath id="mask2"><rect class="run2" x="74" y="205" width="518" height="55"/></clipPath>
+<text class="lime" font-size="25" x="40" y="245">&gt;</text>
+<text x="74" y="244" font-size="23" textLength="518" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask2)">Find a meeting point along the metro.</text>
+<g class="run2"><rect class="lime caret" x="594" y="222" width="3" height="26"/></g>
+<text x="960" y="242" text-anchor="end" class="lime hint">METROLENS</text></g>
+<g class="line " style="--delay:18s">
+<clipPath id="mask3"><rect class="run3" x="74" y="205" width="560" height="55"/></clipPath>
+<text class="lime" font-size="25" x="40" y="245">&gt;</text>
+<text x="74" y="244" font-size="23" textLength="560" lengthAdjust="spacingAndGlyphs" clip-path="url(#mask3)">Turn scanned pages into searchable text.</text>
+<g class="run3"><rect class="lime caret" x="636" y="222" width="3" height="26"/></g>
+<text x="960" y="242" text-anchor="end" class="lime hint">PAGEFLOW</text></g>
+<rect class="glide" x="0" y="194" width="250" height="1.5" fill="url(#ray)"/></svg>
